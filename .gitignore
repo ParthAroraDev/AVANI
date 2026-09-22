@@ -1,6 +1,5 @@
-AVANI/__pycache__
-AVANI/components/__pycache__
-AVANI/models/__pycache__
-AVANI/services/__pycache__
-AVANI/utils/__pycache__
+__pycache__/
+*.py[cod]
+
+.env
 !.env.example
