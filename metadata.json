@@ -1,0 +1,6 @@
+{
+  "name": "AVANI Weather Intelligence",
+  "description": "AI-powered conversational weather intelligence and disaster-awareness platform inspired by Figma Make design.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
