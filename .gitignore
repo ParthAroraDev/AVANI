@@ -1,8 +1,6 @@
-node_modules/
-build/
-dist/
-coverage/
-.DS_Store
-*.log
-.env*
+AVANI/__pycache__
+AVANI/components/__pycache__
+AVANI/models/__pycache__
+AVANI/services/__pycache__
+AVANI/utils/__pycache__
 !.env.example
